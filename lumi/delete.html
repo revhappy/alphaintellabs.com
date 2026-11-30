@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Your Data — Lumi</title>
+<meta name="description" content="How to delete a child's progress from the device, remove saved child profiles, and delete a Lumi parent account.">
+<meta name="theme-color" content="#faf6ee">
+<link rel="canonical" href="https://alphaintellabs.com/lumi/delete">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/lumi/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/css/lumi.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/lumi/">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <g stroke="#ffb524" stroke-width="4" stroke-linecap="round">
+          <line x1="38" y1="24" x2="43" y2="24"/><line x1="33.9" y1="33.9" x2="37.43" y2="37.43"/>
+          <line x1="24" y1="38" x2="24" y2="43"/><line x1="14.1" y1="33.9" x2="10.57" y2="37.43"/>
+          <line x1="10" y1="24" x2="5" y2="24"/><line x1="14.1" y1="14.1" x2="10.57" y2="10.57"/>
+          <line x1="24" y1="10" x2="24" y2="5"/><line x1="33.9" y1="14.1" x2="37.43" y2="10.57"/>
+        </g>
+        <circle cx="24" cy="24" r="9" fill="#ffb524"/>
+        <circle cx="21" cy="21" r="3" fill="#fff9ef" opacity=".9"/>
+      </svg>
+      Lumi
+      <span class="sub">Alpha Intel Labs</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/lumi/">Overview</a></li>
+        <li><a href="/lumi/privacy">Privacy</a></li>
+        <li><a href="/lumi/terms">Terms</a></li>
+        <li><a href="/lumi/support">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!--
+  Matches what the app does today (src/components/ChildrenPanel.tsx):
+  saved child profiles can be removed in the app, but the parent account
+  itself can only be deleted by email. Apple guideline 5.1.1(v) requires
+  account deletion inside the app. When that ships, add the in-app steps
+  under "Parent account" and keep the email route as the fallback.
+-->
+
+<main id="main" class="legal">
+  <div class="read">
+
+    <div class="legal-head">
+      <p class="kicker">Lumi</p>
+      <h1>Delete Your Data</h1>
+    </div>
+
+    <p class="intro">
+      Where a child's information lives depends on whether a parent made an account.
+      Without one, it is only on the device. With one, saved child profiles are also
+      held in our database until you remove them.
+    </p>
+
+    <h2 id="device">On the device</h2>
+    <p>
+      <strong>Delete the Lumi app.</strong> That removes the child's name, age,
+      progress, stickers and settings from the device. On the web, clearing the
+      site's data in the browser does the same.
+    </p>
+
+    <h2 id="profile">A saved child profile</h2>
+    <p>
+      In Lumi, open <strong>Settings &rarr; Account</strong>, answer the grown-ups
+      question and sign in. Under <strong>Saved profiles</strong>, tap
+      <strong>&times;</strong> next to the child, then <strong>Delete?</strong>
+      to confirm. The profile and its progress are removed from our database
+      straight away.
+    </p>
+
+    <h2 id="account">The parent account</h2>
+    <p>
+      Email <a href="mailto:alphaintellabs@gmail.com?subject=Delete%20my%20Lumi%20account">alphaintellabs@gmail.com</a>
+      from the address on the account, with the subject "Delete my Lumi account". We
+      delete it within 30 days and write back when it is done.
+    </p>
+
+    <h2 id="deleted">What is deleted</h2>
+    <ul>
+      <li>The parent's sign-in account and email address</li>
+      <li>Every child profile saved to the account: first name, age, progress, stickers, notes for parents and settings</li>
+      <li>Daily usage counts linked to the account</li>
+    </ul>
+
+    <h2 id="kept">What is not affected</h2>
+    <ul>
+      <li><strong>Lesson conversations</strong> are never saved by us, so there is nothing to delete. OpenAI and Google delete their copies on their own schedules, described in the <a href="/lumi/privacypolicy#ai">Privacy Policy</a>.</li>
+      <li><strong>Progress on a device</strong> stays there until the app is deleted. Signing out does not remove it.</li>
+      <li><strong>Daily usage counts for signed-out use</strong> hold only an IP hash and a count, and are not linked to a name or account.</li>
+    </ul>
+
+    <p>More detail is in the <a href="/lumi/privacypolicy">Privacy Policy</a>.</p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Alpha Intel Labs</p>
+    <ul class="footer-links">
+      <li><a href="/lumi/">Lumi</a></li>
+      <li><a href="/lumi/privacy">Privacy Policy</a></li>
+      <li><a href="/lumi/terms">Terms of Service</a></li>
+      <li><a href="/lumi/support">Support</a></li>
+      <li><a href="mailto:alphaintellabs@gmail.com">Contact</a></li>
+      <li><a href="/">All apps</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

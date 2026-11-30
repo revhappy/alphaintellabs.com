@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64">
+  <!-- The app icon, copied from marble-tutor/scripts/build-icons.mjs:
+       a radiant orb on leaf green. Change it there and change it here. -->
+  <rect width="512" height="512" rx="116" fill="#3fa45b"/>
+  <g stroke="#ffffff" stroke-width="34" stroke-linecap="round">
+    <line x1="406" y1="256" x2="460" y2="256"/>
+    <line x1="362.1" y1="362.1" x2="400.2" y2="400.2"/>
+    <line x1="256" y1="406" x2="256" y2="460"/>
+    <line x1="149.9" y1="362.1" x2="111.8" y2="400.2"/>
+    <line x1="106" y1="256" x2="52" y2="256"/>
+    <line x1="149.9" y1="149.9" x2="111.8" y2="111.8"/>
+    <line x1="256" y1="106" x2="256" y2="52"/>
+    <line x1="362.1" y1="149.9" x2="400.2" y2="111.8"/>
+  </g>
+  <circle cx="256" cy="256" r="100" fill="#ffb524"/>
+  <circle cx="256" cy="256" r="100" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <circle cx="224" cy="224" r="28" fill="#ffffff" opacity="0.9"/>
+</svg>
