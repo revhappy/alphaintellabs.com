@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Lumi</title>
-<meta name="description" content="What Lumi collects from children and parents, where it goes, which AI providers process lessons, how long it is kept, and how a parent can delete it.">
+<meta name="description" content="What Lumi collects from a child and a parent, which AI providers process lessons, how parental consent works, how long data is kept, and how a parent deletes it.">
 <meta name="theme-color" content="#faf6ee">
 <link rel="canonical" href="https://alphaintellabs.com/lumi/privacypolicy">
 <meta name="robots" content="index, follow">
@@ -51,16 +51,15 @@
     <div class="legal-head">
       <p class="kicker">Lumi</p>
       <h1>Privacy Policy</h1>
-      <p class="dates">Effective 29 November 2026</p>
+      <p class="dates">Effective November 30, 2026</p>
     </div>
 
     <p class="intro">
-      Lumi is a tutor for children aged 4 to 12. A child gives it a first name, an
-      age, and their answers during lessons, typed or spoken. Progress stays on the
-      device unless a parent makes an account. To write each reply, the lesson is
-      sent to an AI provider: OpenAI for typed lessons and Google for spoken ones.
-      This policy names every place that information goes, how long it stays, and
-      how a parent can remove it.
+      Lumi is an AI tutor for learners aged 4 to 12. Before the first lesson, a
+      parent signs in to a parent account and agrees to a notice in the app. The
+      child then gives Lumi a first name, an age, and answers, typed or spoken.
+      This policy lists what Lumi keeps, which companies process it, how long it
+      stays, and how a parent can see it or delete it.
     </p>
 
     <nav class="toc" aria-label="Contents">
@@ -68,13 +67,14 @@
       <ol>
         <li><a href="#who">Who we are</a></li>
         <li><a href="#collect">What Lumi collects</a></li>
-        <li><a href="#use">How we use it</a></li>
+        <li><a href="#never">What Lumi never does</a></li>
         <li><a href="#ai">AI processing</a></li>
         <li><a href="#providers">Service providers</a></li>
-        <li><a href="#children">Children's privacy</a></li>
-        <li><a href="#transfers">International transfers</a></li>
+        <li><a href="#consent">Parental consent</a></li>
+        <li><a href="#children">Children's privacy and parents' rights</a></li>
         <li><a href="#retention">How long we keep it</a></li>
-        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#transfers">Where data is processed</a></li>
+        <li><a href="#rights">Other privacy rights</a></li>
         <li><a href="#security">Security</a></li>
         <li><a href="#changes">Changes</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -83,166 +83,168 @@
 
     <h2 id="who">1. Who we are</h2>
     <p>
-      Alpha Intel Labs ("we", "us") operates the Lumi app and the pages on this site
-      (together, the "Service"). We are the operator and controller of the personal
-      information described below. You can reach us at
+      Alpha Intel Labs (Robb Sharma), "we" and "us" below, operates the Lumi app
+      and the pages on this site (together, the "Service"). We decide how the
+      personal information described here is used. You can reach us at
       <a href="mailto:alphaintellabs@gmail.com">alphaintellabs@gmail.com</a>.
     </p>
 
     <h2 id="collect">2. What Lumi collects</h2>
-
-    <h3>Kept on the device</h3>
     <p>
-      Without a parent account, everything below lives only in the app's storage on
-      the device. We do not receive a copy.
+      Lumi collects only what it needs to run lessons and parent accounts.
     </p>
     <table>
-      <thead><tr><th scope="col">What</th><th scope="col">Detail</th></tr></thead>
+      <thead><tr><th scope="col">What</th><th scope="col">Where it is kept</th><th scope="col">Why</th></tr></thead>
       <tbody>
-        <tr><td>Child's first name and age</td><td>Entered on the first screen. The name is limited to 30 characters. The age, from 4 to 12, sets where each subject starts.</td></tr>
-        <tr><td>Learning progress</td><td>Topics mastered, stickers earned, a one-sentence note per mastered topic written by the tutor for parents, review dates, weekly quiz and monthly test scores.</td></tr>
-        <tr><td>Settings</td><td>Lesson language, chosen tutor, whether the tutor character is shown, read-aloud voice, voice lessons on or off, the daily voice-minute limit, and a level per subject.</td></tr>
-        <tr><td>Usage meters</td><td>How many voice minutes and typed messages were used today, so the daily limits work.</td></tr>
-        <tr><td>Access codes</td><td>If a code is redeemed, a signed token that says which plan it unlocks and when it expires.</td></tr>
+        <tr><td>The child's first name or nickname, and age</td><td>On the device. Also in your parent account (Supabase) once you save the profile there.</td><td>The tutor greets the child by name and pitches each lesson at the right level.</td></tr>
+        <tr><td>Learning progress and settings: topics mastered, stickers, a one-sentence note per mastered topic for parents, review dates, quiz and test results, lesson language, tutor character, read-aloud and voice settings, and a level per subject</td><td>On the device, including a durable copy in the app's iOS storage. Also in your parent account once you save the profile there.</td><td>The learning path, and the same progress on another device.</td></tr>
+        <tr><td>The parent's email address and account ID</td><td>Supabase</td><td>Sign-in, account recovery and account deletion.</td></tr>
+        <tr><td>The parental consent record: the notice version, a fingerprint of its exact wording, whether you agreed to typed lessons, voice lessons or both, how consent was given, when, and when it was withdrawn</td><td>Supabase</td><td>Proof that a parent agreed, as COPPA requires.</td></tr>
+        <tr><td>What the child types in a lesson</td><td>Sent to OpenAI to write the tutor's reply. <strong>Not stored by Lumi.</strong></td><td>Running the lesson.</td></tr>
+        <tr><td>What the child says in a voice lesson</td><td>Streamed live from the device to the voice AI provider (section 4). <strong>Not recorded or stored by Lumi.</strong></td><td>Running the voice lesson.</td></tr>
+        <tr><td>Daily lesson counts</td><td>Supabase, keyed to the parent account. A request made without a signed-in account is counted against a salted hash of its IP address instead. <strong>Raw IP addresses are never stored.</strong></td><td>Daily limits that keep costs and screen time in check.</td></tr>
       </tbody>
     </table>
-
-    <h3>Sent during a lesson</h3>
     <p>
-      To write the tutor's replies, each lesson sends the child's
-      <strong>first name, age, the topic, the lesson language, the chosen tutor, and
-      what the child types or says</strong> to an AI provider, as described in
-      <a href="#ai">section 4</a>. Typed lessons pass through our servers on the
-      way; voice audio goes from the device straight to Google. Lesson conversations are
-      <strong>not saved</strong>, either on our servers or on the device once the
-      lesson closes. Only the result (mastered or not, the sticker, and the short
-      note for parents) is kept, on the device.
+      <strong>Sign-in.</strong> With an email and password, Supabase stores the
+      password in a form we cannot read. With Sign in with Apple or Continue with
+      Google, Lumi receives only your email address and an account ID, never your
+      Apple or Google password. Apple's Hide My Email works with Lumi.
     </p>
     <p>
-      <strong>Voice lessons</strong> use the microphone, and only after the device
-      asks permission. While a voice lesson runs, the child's voice streams from the
-      device directly to Google to produce the spoken reply. Lumi does not record or
-      store audio, and the transcript of what the child says is never shown or saved.
-      A single voice lesson stops after 20 minutes at most.
+      <strong>The microphone</strong> is used only during a voice lesson, and only
+      after iOS asks your permission. A single voice lesson stops after 20 minutes
+      at most.
     </p>
     <p>
       <strong>Read-aloud</strong> of typed replies uses the device's own speech
-      voices. Most run on the device; voices marked "online" in Settings are provided
-      over the network by the device or browser maker.
+      voices. Most run on the device; voices marked "online" in Settings come over
+      the network from the device or browser maker.
     </p>
 
-    <h3>If a parent makes an account</h3>
-    <p>
-      A parent account is optional and sits behind a grown-ups-only question. It
-      stores:
-    </p>
+    <h2 id="never">3. What Lumi never does</h2>
     <ul>
-      <li>The parent's <strong>email address</strong>, and a password we never see in readable form, or the sign-in details Google returns if you use Google (your email address and basic profile; never your Google password).</li>
-      <li>Each saved child profile: <strong>first name, age</strong>, and the progress and settings listed in the table above, so they can be restored on another device.</li>
-    </ul>
-
-    <h3>Usage limits and technical data</h3>
-    <p>
-      To stop runaway use, our servers count typed messages and voice lessons per
-      day. The count is keyed to the parent account when one is signed in, and
-      otherwise to a <strong>one-way hash of the device's IP address</strong>; we do
-      not store the IP address itself. Our hosting provider processes standard
-      request data, including IP addresses, to deliver the Service and keep it secure.
-    </p>
-
-    <h3>What we do not collect</h3>
-    <p>
-      Lumi does not ask for a child's last name, photo, address, school, contacts or
-      location. It has no advertising, no third-party analytics and no tracking
-      across other apps or websites. We do not sell or share personal information
-      for advertising.
-    </p>
-
-    <h2 id="use">3. How we use it</h2>
-    <ul>
-      <li><strong>To teach</strong>: writing lessons at the right level, in the right language, with the chosen tutor, and keeping progress. For users in the UK and the EEA, this is performance of our contract with the parent.</li>
-      <li><strong>To run parent accounts</strong>: sign-in, sign-in emails, and syncing saved profiles between devices. Contract.</li>
-      <li><strong>To keep the Service working and affordable</strong>: daily limits, abuse prevention and fixing faults. Our legitimate interest, and for children, support for the internal operations of the Service.</li>
+      <li>No advertising.</li>
+      <li>No tracking across other apps or websites.</li>
+      <li>No analytics or crash-reporting SDKs.</li>
+      <li>No selling or sharing of personal information for anyone's marketing.</li>
+      <li>No public profiles, and no chat between users.</li>
+      <li>No location, and no photos.</li>
     </ul>
     <p>
-      We do not use a child's information for advertising, for profiling outside the
-      lessons themselves, or to train AI models.
+      Lumi does not ask for a child's last name, address, school or contacts. We
+      do not use a child's information to train AI models.
     </p>
 
     <h2 id="ai">4. AI processing</h2>
     <p>
-      <strong>Typed lessons</strong>, and the whiteboard drawings in any lesson, are
-      written by <strong>OpenAI</strong>. For each reply we send OpenAI the lesson
-      instructions (which include the child's first name and age), the topic, and up
-      to the last 40 turns of the conversation. For a whiteboard we send what needs
-      explaining and, when it follows a wrong answer, up to 200 characters of what the
-      child said. No email address or account identifier is sent.
+      <strong>Typed lessons</strong>, and the whiteboard drawings in any lesson,
+      are written by <strong>OpenAI</strong>. For each reply we send OpenAI the
+      lesson instructions (the child's first name and age, the topic, the lesson
+      language and the tutor) and up to the last 40 turns of the conversation. For
+      a whiteboard we send what needs explaining and, after a wrong answer, up to
+      200 characters of what the child said. We send no email address.
     </p>
     <p>
-      OpenAI's API terms say data sent through the API is not used to train its
-      models. OpenAI keeps API requests for up to 30 days for abuse monitoring, then
-      deletes them unless the law requires longer.
+      <strong>Voice lessons</strong> run on <strong>Google's Gemini API</strong>
+      today. We are moving them to <strong>OpenAI's Realtime service</strong>
+      (model gpt-realtime-2.1-mini). From then on, OpenAI processes voice lessons
+      on the same terms as typed lessons, and Google no longer receives them. The
+      notice in the app always names the provider that hears voice lessons, and
+      the move changes that notice, so every parent is asked for consent again
+      before the next lesson.
     </p>
     <p>
-      <strong>Voice lessons</strong> are spoken by <strong>Google's Gemini</strong>.
-      Our server asks Google for a single-use lesson key that carries the lesson
-      instructions (the child's first name and age, the topic, the language and the
-      tutor). The device then connects to Google with that key and streams the
-      microphone audio; Google returns the tutor's voice and a transcript of both
-      sides. Google processes this under its Gemini API terms, which include keeping
-      requests for a limited period to detect misuse.
-      <!-- CONFIRM before publishing: the Gemini API key must belong to a paid
-           (billing-enabled) project. On the unpaid tier Google's terms let it use
-           content to improve its products and allow human review, which this
-           paragraph does not disclose. See HOSTING-REVIEW-LUMI.md. -->
+      In a voice lesson, our server creates a single-use key with the lesson
+      instructions locked in (the child's first name and age, the topic, the
+      language and the tutor). The device uses that key to connect to the
+      provider and streams the microphone audio; the provider sends back the
+      tutor's voice. Lumi keeps no recording, and what the child says is never
+      shown on screen or saved. On OpenAI, a voice session carries a one-way hash
+      of the account ID, never the ID itself, which OpenAI uses for abuse
+      monitoring.
     </p>
     <p>
-      The tutor is instructed never to ask for personal information such as a last
-      name, address, school or photos, to move on without repeating it if a child
-      offers it, and to steer away from scary, violent or grown-up subjects. Speech
-      transcripts shown on screen pass through a filter for words a young child
-      should not see. AI replies can still be wrong.
+      <strong>What OpenAI keeps.</strong> We send every request to OpenAI with
+      storage off ("store: false") and tracing off. OpenAI may still
+      keep API data for up to 30 days for abuse monitoring, then deletes it unless
+      the law requires longer. OpenAI's API terms say API data is not used to
+      train its models.
+    </p>
+    <p>
+      <strong>What Google keeps.</strong> While voice lessons run on Gemini, Google
+      processes them under its Gemini API terms, which let it keep requests for a
+      limited period to detect misuse.
+      <!-- Until VOICE_PROVIDER=openai is live, the Gemini key must belong to a
+           paid (billing-enabled) Google Cloud project. On the unpaid tier
+           Google may use content to improve its products and allow human
+           review, which this paragraph does not disclose. Once voice is on
+           OpenAI, remove Google (Gemini) from sections 2, 4, 5 and 7 and change
+           the effective date. -->
+    </p>
+    <p>
+      The tutor is instructed never to ask for personal information such as a
+      last name, address, school or photos, to move on without repeating it if a
+      child offers it, and to steer away from scary, violent or grown-up subjects.
+      Text the tutor puts on screen passes a filter for words a young child should
+      not see. AI replies can still be wrong.
     </p>
 
     <h2 id="providers">5. Service providers</h2>
     <p>
-      These are the providers we use today. Each acts on our instructions and may use
-      the data only to deliver its service to us.
+      Each provider below acts on our instructions and may use the data only to
+      deliver its service to us.
     </p>
-    <ul>
-      <li><strong>AI for typed lessons and whiteboards</strong>: OpenAI, as described in section 4.</li>
-      <li><strong>AI for voice lessons</strong>: Google (Gemini API), as described in section 4.</li>
-      <li><strong>Accounts and database</strong>: Supabase, which handles parent sign-in, sends sign-in and confirmation emails, and stores parent accounts, saved child profiles and daily usage counts.</li>
-      <li><strong>Google sign-in</strong>: Google, if a parent chooses "Continue with Google".</li>
-      <!-- UPDATE when Lumi's server moves (see HOSTING-REVIEW-LUMI.md). -->
-      <li><strong>Hosting</strong>: Vercel, which runs Lumi's servers and serves the app.</li>
-      <li><strong>App distribution</strong>: Apple, which delivers the app through the App Store under its own privacy policy.</li>
-    </ul>
+    <table>
+      <thead><tr><th scope="col">Provider</th><th scope="col">What it does for Lumi</th></tr></thead>
+      <tbody>
+        <tr><td>OpenAI</td><td>Writes typed lessons and whiteboard drawings. Runs voice lessons once they move to OpenAI Realtime (section 4).</td></tr>
+        <tr><td>Google (Gemini API)</td><td>Runs voice lessons today, until they move to OpenAI.</td></tr>
+        <tr><td>Supabase</td><td>Database and sign-in. Holds parent accounts, saved child profiles, consent records and daily lesson counts.</td></tr>
+        <tr><td>Vercel</td><td>Hosts the Lumi app and its servers. Keeps short-lived request logs, which can include IP addresses.</td></tr>
+        <tr><td>Apple, Google</td><td>Sign-in, only if you choose Sign in with Apple or Continue with Google.</td></tr>
+      </tbody>
+    </table>
     <p>
-      Lumi does not take payments today. If paid plans are added to the app, Apple
-      will process them, and we will update this policy, including any
-      subscription-status provider, before they go live. You can ask us for the
-      current list of providers and where they are located.
+      Apple also delivers the app through the App Store, under its own privacy
+      policy. Lumi has no purchases, so no payment provider receives your data. If
+      that changes, we will update this policy first.
     </p>
 
-    <h2 id="children">6. Children's privacy</h2>
+    <h2 id="consent">6. Parental consent</h2>
     <p>
-      Lumi is made for children under 13, so we treat everything a child enters as a
-      child's personal information. This section is our notice to parents.
+      Lumi asks a parent before any lesson. In Settings &rarr; Account, the parent
+      answers a grown-ups-only question, signs in, reads the notice of what Lumi
+      collects and which services process it, and agrees. That yes covers typed
+      lessons. Voice lessons need a second, separate yes.
+    </p>
+    <p>
+      We record each consent as described in section 2. Our servers check for a
+      current consent before every lesson and refuse the lesson without one.
+      Withdrawing consent in Settings &rarr; Account stops lessons on every device
+      signed in to the account, straight away. Saved progress stays until you
+      delete it.
+    </p>
+
+    <h2 id="children">7. Children's privacy and parents' rights</h2>
+    <p>
+      Lumi is directed at learners under 13, so we treat everything a child enters
+      as a child's personal information. This section is our notice to parents
+      under the Children's Online Privacy Protection Act (COPPA).
     </p>
     <ul>
-      <li><strong>What we collect from children</strong>: a first name, an age, typed answers and, in voice lessons, their voice, as set out in section 2.</li>
-      <li><strong>How it is used</strong>: only to run the lesson in front of them and to keep their progress (section 3).</li>
-      <li><strong>Who receives it</strong>: OpenAI and Google to write the tutor's replies, our hosting provider to carry the request, and Supabase if a parent has saved the profile to an account. We do not disclose it to anyone else, and never for advertising.</li>
-      <li><strong>No ads and no tracking</strong>: Lumi shows no advertising and contains no third-party analytics.</li>
-      <li><strong>Accounts are for parents</strong>: a child cannot create one. The account form sits behind a question meant for grown-ups.</li>
-      <li><strong>We collect no more than the lesson needs.</strong> A child does not have to give any information beyond a first name and age to use Lumi.</li>
+      <li><strong>What we collect from a child</strong>: a first name, an age, typed answers and, in voice lessons, their voice (section 2).</li>
+      <li><strong>How it is used</strong>: only to run the lesson in front of them and to keep their progress.</li>
+      <li><strong>Who receives it</strong>: OpenAI, and Google while it runs voice lessons, to write and speak the tutor's replies; Vercel, to carry the request; Supabase, for anything saved to your account. Nobody else, and never for advertising.</li>
+      <li><strong>No more than a lesson needs</strong>: a child does not have to give anything beyond a first name and an age.</li>
+      <li><strong>Accounts are for parents</strong>: a child cannot create one or give consent. Both sit behind the grown-ups-only question.</li>
     </ul>
     <p>A parent can at any time:</p>
     <ul>
-      <li><strong>Review</strong> what Lumi holds: Settings shows the profile on the device. For anything saved to an account, email us and we will send it.</li>
-      <li><strong>Delete it</strong>: remove a saved child profile in Settings &rarr; Account, delete the app to remove what is on the device, or ask us to delete the account. See <a href="/lumi/delete">Delete your data</a>.</li>
-      <li><strong>Stop further collection</strong>: turn voice lessons off in Settings, stop using Lumi, and ask us to delete the account.</li>
+      <li><strong>Review</strong> the child's information. The profile and progress are on screen in the app. For a copy of what your account holds, email us.</li>
+      <li><strong>Have it deleted</strong>, in the app (Settings &rarr; Account &rarr; Delete account&hellip;) or by email. See <a href="/lumi/delete">Delete your data</a>.</li>
+      <li><strong>Withdraw consent</strong> in Settings &rarr; Account. Lessons stop until you agree again.</li>
+      <li><strong>Refuse further collection</strong>: withdraw consent, or do not give the separate yes for voice lessons, so the microphone is never used.</li>
     </ul>
     <p>
       Write to <a href="mailto:alphaintellabs@gmail.com?subject=Lumi%20parent%20request">alphaintellabs@gmail.com</a>
@@ -250,36 +252,40 @@
       address before we act.
     </p>
 
-    <h2 id="transfers">7. International transfers</h2>
-    <p>
-      Our servers and our providers are mainly in the United States, so information
-      is processed there. Where a transfer leaves the UK or the EEA, it relies on an
-      appropriate safeguard, normally the European Commission's Standard Contractual
-      Clauses with the UK Addendum. Ask us for the safeguard behind a particular
-      transfer.
-    </p>
-
     <h2 id="retention">8. How long we keep it</h2>
     <ul>
-      <li><strong>On the device</strong>: until you delete the app, or start fresh with a new learner.</li>
-      <li><strong>Lesson conversations</strong>: not kept by us. OpenAI keeps API requests for up to 30 days, and Google for a limited period, as described in section 4.</li>
-      <li><strong>Parent account and saved child profiles</strong>: until you delete the profile or ask us to delete the account. Deleting the account deletes every child profile saved to it.</li>
-      <li><strong>Daily usage counts</strong>: one row per day holding counts and either an account identifier or an IP hash, with no lesson content.</li>
-      <li><strong>Server logs</strong>: kept for a short period by our hosting provider, then deleted.</li>
+      <li><strong>On the device</strong>: until you delete the app, start fresh with a new learner, or tick "Also remove [name]'s progress from this device" when you delete the account.</li>
+      <li><strong>Parent account, saved child profiles and consent records</strong>: until you delete the account. Deleting it in the app (Settings &rarr; Account &rarr; Delete account&hellip;) removes the account, every child profile and the consent records at once, together with the account's daily lesson counts. A withdrawn consent stays on record, marked withdrawn, until then.</li>
+      <li><strong>Lesson text and voice</strong>: not kept by Lumi. The AI provider's own retention applies (section 4).</li>
+      <li><strong>Daily lesson counts for an account</strong>: kept until the account is deleted.</li>
+      <li><strong>Daily lesson counts without an account</strong>: hold only the salted IP hash, the date and the counts, are not linked to any name or account, and have no set deletion date.</li>
+      <li><strong>Request logs</strong>: kept for a short period by Vercel, then deleted.</li>
     </ul>
+    <!-- If a scheduled cleanup of daily lesson counts is added
+         (APP-STORE-LAUNCH.md section 9), state its period above. -->
 
-    <h2 id="rights">9. Your rights</h2>
+    <h2 id="transfers">9. Where data is processed</h2>
+    <p>
+      Lumi's data is processed in the United States. Where a transfer leaves the
+      UK or the EEA, it relies on an appropriate safeguard, normally the European
+      Commission's Standard Contractual Clauses with the UK Addendum. Ask us for
+      the safeguard behind a particular transfer.
+    </p>
+
+    <h2 id="rights">10. Other privacy rights</h2>
     <p>Wherever you live, you can ask us to show you, correct, or delete the information we hold about you or your child, and we will not treat you differently for asking.</p>
     <p>
-      If you are in the UK or the EEA, you also have the rights of access,
-      rectification, erasure, restriction, portability, and objection to processing
-      based on legitimate interests, and you may complain to your data protection
+      If you are in the UK or the EEA, we process this information to perform our
+      contract with you and to keep the Service secure and within its limits (our
+      legitimate interest). You also have the rights of access, rectification,
+      erasure, restriction, portability, and objection to processing based on
+      legitimate interests, and you may complain to your data protection
       authority. In the UK that is the Information Commissioner's Office.
     </p>
     <p>
-      If you are in California, you may ask for the categories and specific pieces of
-      personal information we hold and ask us to delete or correct them. We do not
-      sell personal information or share it for cross-context behavioural
+      If you are in California, you may ask for the categories and specific pieces
+      of personal information we hold and ask us to delete or correct them. We do
+      not sell personal information or share it for cross-context behavioural
       advertising.
     </p>
     <p>
@@ -287,28 +293,29 @@
       and are answered within 30 days.
     </p>
 
-    <h2 id="security">10. Security</h2>
+    <h2 id="security">11. Security</h2>
+    <ul>
+      <li>All traffic is encrypted in transit (TLS).</li>
+      <li>Database rules let each parent account read only its own children.</li>
+      <li>Only our servers can write consent records and daily lesson counts.</li>
+      <li>Our AI keys stay on our servers. A voice lesson gets a single-use key locked to that one lesson.</li>
+    </ul>
     <p>
-      Traffic runs over HTTPS. Our AI keys stay on our servers; a voice lesson gets a
-      single-use key locked to that one lesson. Saved child profiles are protected by
-      database rules that let each parent account read only its own children, and
-      usage counts can be written only by our servers. No system is perfectly secure.
-      If a breach affects your information and the law requires it, we will tell you
-      and the relevant regulator.
+      No system is perfectly secure. If a breach affects your information and the
+      law requires it, we will tell you and the relevant regulator.
     </p>
 
-    <h2 id="changes">11. Changes</h2>
+    <h2 id="changes">12. Changes</h2>
     <p>
-      When this policy changes, the date at the top changes too. If a change
-      materially affects information already collected about a child, we will tell
-      parents in the app and, where the law requires it, ask for consent again before
-      the change applies.
+      When this policy changes, the date at the top changes too. When the notice
+      in the app changes, for example to name a new provider, Lumi asks every
+      parent for consent again before the next lesson.
     </p>
 
-    <h2 id="contact">12. Contact</h2>
+    <h2 id="contact">13. Contact</h2>
     <div class="contact">
       <p><strong>Alpha Intel Labs</strong></p>
-      <p>Aliso Viejo, California, United States</p>
+      <p>Robb Sharma</p>
       <p><a href="mailto:alphaintellabs@gmail.com">alphaintellabs@gmail.com</a></p>
       <p style="margin-top:.75rem"><a href="/lumi/terms">Terms of Service</a> &nbsp;·&nbsp; <a href="/lumi/support">Support</a> &nbsp;·&nbsp; <a href="/lumi/delete">Delete your data</a> &nbsp;·&nbsp; <a href="/lumi/">About Lumi</a></p>
     </div>
